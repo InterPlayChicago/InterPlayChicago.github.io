@@ -41,3 +41,5 @@ leftovers go to the next jam.
 Potluck happens the third Wednesday of every month.
 
 [Register here](https://docs.google.com/forms/d/e/1FAIpQLSdUSFWsCmrLNity7XYiDuWDu5WVz44WHkyXzagp0srE4F88PQ/viewform){: target="_blank"}
+
+![QR code for this event page](/assets/images/2026-12-16-Devised-Physical-Theater/qr.svg "QR code for this event page"){: width="200"}
