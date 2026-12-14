@@ -1,6 +1,6 @@
 ---
 sub_title: Come & play, relax from our cruel world
-leaders: [camille, amina, tron, agnotti]
+leaders: [agnotti]
 time: 7pm
 location: En Las Tablas, 4111 W Armitage Ave, Chicago IL
 ---
